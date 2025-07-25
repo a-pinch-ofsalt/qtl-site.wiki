@@ -7,11 +7,15 @@
 
 2. Disable Row Level Security (RLS). Not doing so will result in no data when a search is made.
 <img width="739" height="720" alt="image" src="https://github.com/user-attachments/assets/79d8e7f3-c4f1-4c37-915c-96371fb78fbf" />
+
 3. `Import data from CSV` > `Save`. Only `.csv` is supported.
 <img width="654" height="284" alt="image" src="https://github.com/user-attachments/assets/c21ec2da-e193-4887-a89a-fcc73d2411d2" />
+
 4. Choose one or more columns as an ID. In this case, each unique `variant` and `gene` combination serves as a row ID.
-5. Add a name and description<br>
+
+5. Add a name and description
 <img width="672" height="197" alt="image" src="https://github.com/user-attachments/assets/2d7758dd-fb98-4f0e-b94f-ac992ca46fe5" />
+
 6. Save
 
 ## How to update the website to include the Supabase table

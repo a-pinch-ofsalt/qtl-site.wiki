@@ -1,5 +1,7 @@
-Tables are stored in [Supabase](supabase.com). For table access, please contact Franklin Hiciano through Slack or `fhiciano5@gmail.com`
+# Adding a table
+[Supabase](supabase.com) stores the QTL and boxplot data. To add tables to the database, please Franklin Hiciano through Slack or `fhiciano5@gmail.com` so I can invite you to the organization on Supabase.
 
+## How to add a table in Supabase
 1. Projects > qtl-site > Table Editor > New Table
 <img width="627" height="363" alt="image" src="https://github.com/user-attachments/assets/45ccf665-fd62-4544-972f-3b2c9588eef9" />
 2. Disable Row Level Security (RLS). Not doing so will result in no data when a search is made.
@@ -7,10 +9,13 @@ Tables are stored in [Supabase](supabase.com). For table access, please contact 
 3. `Import data from CSV` > `Save`. Only `.csv` is supported.
 <img width="654" height="284" alt="image" src="https://github.com/user-attachments/assets/c21ec2da-e193-4887-a89a-fcc73d2411d2" />
 4. Choose one or more columns as an ID. In this case, each unique `variant` and `gene` combination serves as a row ID.
-5. Add a name and description
+5. Add a name and description<br>
 <img width="672" height="197" alt="image" src="https://github.com/user-attachments/assets/2d7758dd-fb98-4f0e-b94f-ac992ca46fe5" />
 6. Save
-7. Edit `index.html`:
+
+## How to update the website to include the Supabase table
+The javascript code automatically reads `<div>`s with id `table-panel` from the HTML and searches for their `data-table` name in Supabase.
+1. Edit `index.html`:
 Copy this code:
 ```html
 <details>
@@ -18,8 +23,8 @@ Copy this code:
     <div class="table-panel" data-table="table_name"></div>
 </details>
 ```
-Replace both `table_name` with the name of the table in Supabase.
-Paste the code within this code block
+2. Replace both `table_name` with the name of the table in Supabase.
+3. Paste the code within this code block
 ```html
 <section id="accordions" style="margin-top:1em;">
 ...

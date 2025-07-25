@@ -4,6 +4,7 @@
 ## How to add a table in Supabase
 1. Projects > qtl-site > Table Editor > New Table
 <img width="627" height="363" alt="image" src="https://github.com/user-attachments/assets/45ccf665-fd62-4544-972f-3b2c9588eef9" />
+
 2. Disable Row Level Security (RLS). Not doing so will result in no data when a search is made.
 <img width="739" height="720" alt="image" src="https://github.com/user-attachments/assets/79d8e7f3-c4f1-4c37-915c-96371fb78fbf" />
 3. `Import data from CSV` > `Save`. Only `.csv` is supported.

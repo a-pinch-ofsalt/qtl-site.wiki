@@ -39,8 +39,13 @@ Copy this code:
 ``` 
 
 # Resolving issues
+## Column has `""`
+In this case, you do not have to create a new table. Simply try uploading your `.csv` into the empty table and it should go away.
+
+<img width="160" height="105" alt="image" src="https://github.com/user-attachments/assets/1b1caffa-0824-4041-959b-03a69debe371" />
+
 ## Column has incorrect data type
-Example:
+Example error:
 > Table K_L_guQTL_cleaned has been created but we ran into an error while inserting rows: invalid input syntax for type bigint: "170.0"
 > Do check your spreadsheet if there are any discrepancies.
 
@@ -67,8 +72,3 @@ The `Dtype` indicates the correct data type for that column. Scroll left and rig
 <img width="344" height="122" alt="image" src="https://github.com/user-attachments/assets/e873c20c-3e15-4078-bbad-2ee878033183" />
 
 Once you find the column whose data type does not match, `edit column` > `data type` allows changing the columns's data type.
-
-## Column has `""`
-In this case, you do not have to create a new table. Simply try uploading your `.csv` into the empty table and it should go away.
-
-<img width="160" height="105" alt="image" src="https://github.com/user-attachments/assets/1b1caffa-0824-4041-959b-03a69debe371" />

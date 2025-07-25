@@ -1,5 +1,5 @@
 # Adding a table
-[Supabase](supabase.com) stores the QTL and boxplot data. To add tables to the database, please Franklin Hiciano through Slack or `fhiciano5@gmail.com` so I can invite you to the organization on Supabase.
+[Supabase](supabase.com) stores the QTL and boxplot data. To add tables to the database, please contact Franklin Hiciano through Slack or `fhiciano5@gmail.com` so I can invite you to the organization on Supabase.
 
 ## How to add a table in Supabase
 1. Projects > qtl-site > Table Editor > New Table
@@ -12,6 +12,8 @@
 <img width="654" height="284" alt="image" src="https://github.com/user-attachments/assets/c21ec2da-e193-4887-a89a-fcc73d2411d2" />
 
 4. Choose one or more columns as an ID. In this case, each unique `variant` and `gene` combination serves as a row ID.
+
+<img width="647" height="283" alt="Screenshot 2025-07-25 171732" src="https://github.com/user-attachments/assets/214b8827-7f85-405a-b3f1-0ba128a8aea1" />
 
 5. Add a name and description
 <img width="672" height="197" alt="image" src="https://github.com/user-attachments/assets/2d7758dd-fb98-4f0e-b94f-ac992ca46fe5" />
@@ -61,10 +63,12 @@ Data columns (total 51 columns):
 ...
 ```
 The `Dtype` indicates the correct data type for that column. Scroll left and right while viewing the table and verify that each column's data type matches. The data type is displayed next to the column name.
+
 <img width="344" height="122" alt="image" src="https://github.com/user-attachments/assets/e873c20c-3e15-4078-bbad-2ee878033183" />
 
 Once you find the column whose data type does not match, `edit column` > `data type` allows changing the columns's data type.
 
 ## Column has `""`
 In this case, you do not have to create a new table. Simply try uploading your `.csv` into the empty table and it should go away.
+
 <img width="160" height="105" alt="image" src="https://github.com/user-attachments/assets/1b1caffa-0824-4041-959b-03a69debe371" />
